@@ -1,887 +1,1500 @@
 <!DOCTYPE html>
-<!--[if IE 8]><html class="ie" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US"> <![endif]-->
-<!--[if (gte IE 9)|!(IE)]><!-->
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US">
+<html lang="en">
   <head>
-    <!-- Basic Page Needs -->
-    <meta charset="utf-8" />
-    <!--[if IE
-      ]><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"
-    /><![endif]-->
-    <title>Olusegu - Portfolio</title>
-    <meta name="description" content="Jayden" />
+    <!-- Title -->
+    <title>Olusegun - Personal Portfolio</title>
 
-    <meta name="keywords" content="" />
-    <meta name="author" content="themesflat.com" />
-
-    <!-- Mobile Specific Metas -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Olusegun" />
+    <meta name="robots" content="index, follow" />
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, maximum-scale=1"
+      name="keywords"
+      content="software developer, software engineer, blockchain"
     />
+    <meta name="description" content="Portfolio" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Bootstrap  -->
-    <link rel="stylesheet" type="text/css" href="asset/css/bootstrap.css" />
+    <!-- FAVICONS ICON -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.png" />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="assets/icons/line-awesome/css/line-awesome.min.css"
+    />
     <link
       rel="stylesheet"
       type="text/css"
-      href="asset/css/bootstrap-select.min.css"
+      href="assets/icons/flaticon/flaticon.css"
     />
-
-    <!-- Theme Style -->
-    <link rel="stylesheet" type="text/css" href="asset/css/styles.css" />
     <link
       rel="stylesheet"
       type="text/css"
-      href="asset/css/swiper-bundle.min.css"
+      href="assets/icons/fontawesome/css/all.min.css"
     />
-    <link rel="stylesheet" type="text/css" href="asset/css/odometer.min.css" />
-    <link rel="stylesheet" type="text/css" href="asset/css/lightbox.min.css" />
-
-    <!-- Animation Style -->
-    <link rel="stylesheet" type="text/css" href="asset/css/animate.min.css" />
-
-    <!-- Font -->
-    <link rel="stylesheet" href="asset/font/fonts.css" />
-
-    <!-- Icon -->
     <link
       rel="stylesheet"
       type="text/css"
-      href="asset/icons/icomoon/style.css"
+      href="assets/icons/themify-icons/css/themify-icons.css"
     />
 
-    <!-- Favicon and Touch Icons  -->
-    <link rel="shortcut icon" href="asset/images/logo/favicon.png" />
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/vendor/animate/animate.min.css" />
+
+    <!-- style -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com/" />
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
     <link
-      rel="apple-touch-icon-precomposed"
-      href="asset/images/logo/favicon.png"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&amp;display=swap"
+      rel="stylesheet"
     />
   </head>
 
-  <body class="counter-scroll">
-    <!-- Start Wrapper -->
-    <div id="wrapper">
-      <video class="body-overlay" muted autoplay loop playsinline>
-        <source src="asset/images/bg-3d/video2.mp4" type="video/mp4" />
-      </video>
-
-      <!-- tf-btn-menu -->
-      <div class="tf-btn-menu d-xl-none">
-        <img src="asset/icons/dashboard.svg" alt="" />
+  <body id="bg" class="selection:bg-primary selection:text-white">
+    <!-- preload -->
+    <div id="loading-area" class="pxl-loader style-2">
+      <div class="loading-spinner">
+        <div class="loading-dot1"></div>
+        <div class="loading-dot2"></div>
       </div>
-      <!-- /tf-btn-menu -->
+    </div>
+    <!-- preload -->
 
-      <!-- tf-sidebar-menu -->
-      <div class="tf-sidebar-menu tf-canvas">
-        <div class="overlay"></div>
-        <div class="sidebar-menu-inner">
-          <div class="sidebar-wrap">
-            <div class="sidebar-heading">
-              <div class="heading text-body-1 dot-before">Menu</div>
-              <span class="close-canvas">
-                <i class="icon icon-times-solid"></i>
-              </span>
-            </div>
-            <ul class="sidebar-nav nav-scroll">
-              <li>
-                <a class="scroll-to active" href="#home">
-                  <i class="icon icon-home-solid"></i
-                  ><span class="text-body-2">Home</span>
-                </a>
-              </li>
-              <li>
-                <a class="scroll-to" href="#about">
-                  <i class="icon icon-user-solid"></i
-                  ><span class="text-body-2">About</span>
-                </a>
-              </li>
-              <li>
-                <a class="scroll-to" href="#services">
-                  <i class="icon icon-stream-solid"></i
-                  ><span class="text-body-2">Skills</span>
-                </a>
-              </li>
-              <li>
-                <a class="scroll-to" href="#experience">
-                  <i class="icon icon-toolbox-solid"></i
-                  ><span class="text-body-2">Experience</span>
-                </a>
-              </li>
-              <li>
-                <a class="scroll-to" href="#works">
-                  <i class="icon icon-tasks-solid"></i
-                  ><span class="text-body-2">Projects</span>
-                </a>
-              </li>
-              <li>
-                <a class="scroll-to" href="#contact">
-                  <i class="icon icon-envelope-solid"></i
-                  ><span class="text-body-2">Contact</span>
-                </a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <!-- /tf-sidebar-menu -->
-
-      <!-- tf-setting-color -->
-      <div class="tf-setting-color tf-canvas">
-        <div class="btn-setting-color">
-          <i class="icon icon-cog-solid"></i>
-        </div>
-        <div class="inner">
-          <div class="overlay"></div>
-          <div class="setting-color-option">
-            <span class="close-canvas">
-              <i class="icon icon-times-solid"></i>
-            </span>
-            <h2 class="heading">Configuration</h2>
-            <div class="settings-color-option-inner">
-              <h6 class="title">COLORS</h6>
-              <div class="settings-color list-choose">
-                <a href="javascript:void(0);" class="choose-item active"></a>
-                <a href="javascript:void(0);" class="choose-item"></a>
-                <a href="javascript:void(0);" class="choose-item"></a>
-                <a href="javascript:void(0);" class="choose-item"></a>
-                <a href="javascript:void(0);" class="choose-item"></a>
-                <a href="javascript:void(0);" class="choose-item"></a>
-                <a href="javascript:void(0);" class="choose-item"></a>
-                <a href="javascript:void(0);" class="choose-item"></a>
-                <a href="javascript:void(0);" class="choose-item"></a>
-                <a href="javascript:void(0);" class="choose-item"></a>
-              </div>
-
-              <h6 class="title">THREE DIMENSIONAL SHAPES</h6>
-              <ul class="settings-themes">
-                <li><a href="home2.html">Liquids Wavy</a></li>
+    <!-- Header -->
+    <header class="absolute top-0 left-0 w-full z-9999 site-header">
+      <div class="main-bar">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center">
+            <!-- <div class="menu-btn"><a href="javascript:void(0);" class="mr-20 bars-icon"><i class="fa-solid fa-bars"></i></a></div> -->
+            <div><a href="/" class="max-lg:hidden text-lg font-semibold text-secondary">OLUSEGUN</a></div>
+            <nav class="sm:ml-63">
+              <ul class="flex justify-between items-center lg:gap-50 gap-20">
                 <li>
-                  <a href="home2-v2.html" class="active">3D Abstract Ball</a>
+                  <a
+                    href="/"
+                    class="max-lg:hidden text-lg font-semibold text-secondary capitalize"
+                    >Works</a
+                  >
                 </li>
-                <li><a href="home2-v3.html">Water Waves</a></li>
-                <li><a href="home2-v4.html">Earth Lines Sphere</a></li>
-                <li><a href="home2-v5.html">Solid Color</a></li>
-                <li><a href="home2-v6.html">Simple Strings</a></li>
+                <li>
+                  <a
+                    href="/"
+                    class="max-lg:hidden text-lg font-semibold text-secondary capitalize"
+                    >Contact</a
+                  >
+                </li>
               </ul>
+            </nav>
+          </div>
+          <div class="flex items-center group text-black">
+            <a
+              href="tel:+1(123)456-78-90"
+              class="max-lg:hidden text-lg font-semibold text-secondary capitalize"
+              >+2348103211680</a
+            >
+            <div class="sm:ml-78">
+              <a href="/" class="btn btn-secondary max-sm:p-10">Hire Me</a>
             </div>
           </div>
         </div>
       </div>
-      <!-- /tf-setting-color -->
+    </header>
+    <!-- Header end -->
 
-      <!-- right-nav -->
-      <ul class="right-nav nav-scroll">
-        <li>
-          <a class="scroll-to" href="#home">
-            <i class="icon icon-home-solid"></i>
-            <span class="tooltip text-body-3">Home</span>
-          </a>
-        </li>
-        <li>
-          <a class="scroll-to" href="#about">
-            <i class="icon icon-user-solid"></i>
-            <span class="tooltip text-body-3">About</span>
-          </a>
-        </li>
-        <li>
-          <a class="scroll-to" href="#services">
-            <i class="icon icon-stream-solid"></i>
-            <span class="tooltip text-body-3">Skills</span>
-          </a>
-        </li>
-        <li>
-          <a class="scroll-to" href="#works">
-            <i class="icon icon-tasks-solid"></i>
-            <span class="tooltip text-body-3">Works</span>
-          </a>
-        </li>
-        <li>
-          <a class="scroll-to" href="#contact">
-            <i class="icon icon-envelope-solid"></i>
-            <span class="tooltip text-body-3">Contact</span>
-          </a>
-        </li>
-      </ul>
-      <!-- /right-nav -->
-
-      <div class="line-page"></div>
-
-      <!-- main-content -->
-      <div class="main-content relative">
-        <!-- section-header -->
-        <div class="section-has-dot section-header">
-          <span></span>
-          <div class="tf-container">
-            <div class="row">
-              <div class="offset-xl-2 col-xl-8 offset-lg-2 col-lg-8">
-                <div class="header-inner">
-                  <div class="logo-wrap">
-                    <img src="asset/images/logo/favicon.png" alt="" />
-                    <span class="fw-medium">Olusegun</span>
-                  </div>
-                  <div class="box-status">
-                    <div class="dot"></div>
-                    <div class="text-body-1">
-                      Available for <span class="number">projects</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- /section-header -->
-        <!-- wrapper-content -->
-        <div class="wrapper-content-1 relative overflow-hidden">
-          <!-- section-banner -->
-          <div class="section-has-dot section-banner style-lg" id="home">
-            <span></span>
-            <div class="tf-container">
-              <div class="row">
-                <div class="offset-xl-2 col-xl-8 offset-lg-2 col-lg-8">
-                  <div class="wrap-section">
-                    <div class="image">
-                      <div class="avatar avatar-wrap">
-                        <img
-                          class="lazyload avatar-bg"
-                          src="asset/images/avatar/avatar-1.png"
-                          data-src="asset/images/avatar/avatar-1.png"
-                          alt=""
-                        />
-                      </div>
-                      <img
-                        class="lazyload signature wow fadeInLeft"
-                        src="asset/images/section/signature-2.png"
-                        data-src="asset/images/section/signature-2.png"
-                        alt=""
-                      />
-                    </div>
-                    <div class="infor">
-                      <div class="text sub-heading split-text effect-right">
-                        Hi, I'm <span class="fw-medium">Olusegun Olajide</span>.
-                        <br />
-                        Working as
-                        <span class="fw-medium">Software Developer</span>
-                      </div>
-                    </div>
-                    <ul
-                      class="social-links style-1 justify-content-center wow fadeInUp"
-                    >
-                      <li>
-                        <a href="https://wa.me/+2348103211680/" target="_blank">
-                          <i class="icon icon-whatsapp"></i>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="https://gist.github.com/SJOG05" target="_blank"
-                          ><i class="icon icon-github"></i
-                        ></a>
-                      </li>
-                      <li>
-                        <a
-                          href="https://www.linkedin.com/in/olusegun-olajide/"
-                          target="_blank"
-                          ><i class="icon icon-linkedin-in"></i
-                        ></a>
-                      </li>
-                    </ul>
-                    <div class="bottom">
-                      <a href="#contact" class="btns-link wow fadeInUp">
-                        <div class="text-body-1 text">Start a Project</div>
-                        <i class="icon icon-arrow-top-right"></i>
-                      </a>
-                      <a href="#works" class="btns-link1 wow fadeInUp">
-                        <div class="text-body-1 text">View my Works</div>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- /section-banner -->
-          <!-- section-hero -->
-          <div class="section-has-dot section-hero">
-            <span></span>
-            <div class="tf-container">
-              <div class="row">
-                <div class="offset-xl-2 col-xl-8 offset-lg-2 col-lg-8">
-                  <div class="wrap-section">
-                    <div class="indicators">
-                      <div class="more-infor">
-                        <div class="customer-box">
-                          <div class="image">
-                            <img
-                              src="asset/images/avatar/avatar-3.png"
-                              alt=""
-                            />
-                            <img
-                              src="asset/images/avatar/avatar-4.png"
-                              alt=""
-                            />
-                            <img
-                              src="asset/images/avatar/avatar-5.png"
-                              alt=""
-                            />
-                          </div>
-                          <div>
-                            <div class="ratings">
-                              <i class="icon icon-star-solid"></i>
-                              <i class="icon icon-star-solid"></i>
-                              <i class="icon icon-star-solid"></i>
-                              <i class="icon icon-star-solid"></i>
-                              <i class="icon icon-star-solid"></i>
-                            </div>
-                            <div class="text-body-2 fw-medium text">
-                              50+ Customer
-                            </div>
-                          </div>
-                        </div>
-                        <div class="worldwide style-1 text-body-1">
-                          <div class="text">
-                            Ready for <span>Global Project</span>
-                          </div>
-                          <div class="line"></div>
-                          <i class="icon icon-global"></i>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- /section-hero -->
-          <!-- section-about -->
-          <section class="section-has-dot section-about v2" id="about">
-            <span></span>
-            <div class="tf-container">
-              <div class="row">
-                <div class="offset-xl-2 col-xl-8 offset-lg-2 col-lg-8">
-                  <div class="wrap-section">
-                    <div class="heading">
-                      <div class="text-body-2 dot-before subtitle fw-medium">
-                        About Me
-                      </div>
-                      <div>
-                        <div class="text-body-2 text-color-change">
-                          Detail-oriented with over 8 years of experience, a
-                          proven knowledge of information technology, network
-                          security and web design aiming to increase my
-                          knowledge and skills to contribute to a healthy and
-                          safe cyber environment.
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-          <!-- /section-about -->
-          <!-- section-services -->
-          <div class="section-has-dot section-services" id="services">
-            <span></span>
-            <div class="tf-container">
-              <div class="row">
-                <div class="offset-xl-2 col-xl-8 offset-lg-2 col-lg-8">
-                  <div class="wrap-section">
-                    <div class="section-services-inner">
-                      <div class="text-body-2 dot-before subtitle">
-                        My Skills
-                      </div>
-                      <div
-                        class="services-wrap accordion-wrap"
-                        id="accordion-services"
-                      >
-                        <div
-                          class="item active accordion-item"
-                          data-bs-toggle="collapse"
-                          role="button"
-                          data-bs-target="#collapse-services-1"
-                          aria-expanded="true"
-                          aria-controls="collapse-services-1"
-                        >
-                          <div class="heading accordion-head">
-                            <div class="icon">
-                              <i class="icon-pen-nib-solid"></i>
-                            </div>
-                            <div class="text-display-2 title fw-medium">
-                              <div class="split-text effect-right">Backend</div>
-                              <span class="text-body-1">(01)</span>
-                            </div>
-                          </div>
-                          <div
-                            id="collapse-services-1"
-                            class="accordion-collapse collapse show"
-                            data-bs-parent="#accordion-services"
-                          >
-                            <div class="list-text">
-                              <div class="text sub-heading">Solidity</div>
-                              <div class="text sub-heading">Hardhat</div>
-                              <div class="text sub-heading">Python</div>
-                              <div class="text sub-heading">Sql</div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          class="item collapsed accordion-item"
-                          data-bs-toggle="collapse"
-                          role="button"
-                          data-bs-target="#collapse-services-3"
-                          aria-expanded="true"
-                          aria-controls="collapse-services-3"
-                        >
-                          <div class="heading accordion-head">
-                            <div class="icon">
-                              <i class="icon-crop-alt-solid"></i>
-                            </div>
-                            <div class="text-display-2 title fw-medium">
-                              <div class="split-text effect-right">
-                                Data Analysis
-                              </div>
-                              <span class="text-body-1">(02)</span>
-                            </div>
-                          </div>
-                          <div
-                            id="collapse-services-3"
-                            class="accordion-collapse collapse"
-                            data-bs-parent="#accordion-services"
-                          >
-                            <div class="list-text">
-                              <div class="text sub-heading">Python</div>
-                              <div class="text sub-heading">Tableau</div>
-                              <div class="text sub-heading">
-                                Microsoft Office
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          class="item collapsed accordion-item"
-                          data-bs-toggle="collapse"
-                          role="button"
-                          data-bs-target="#collapse-services-2"
-                          aria-expanded="true"
-                          aria-controls="collapse-services-2"
-                        >
-                          <div class="heading accordion-head">
-                            <div class="icon">
-                              <i class="icon-ribbon-solid"></i>
-                            </div>
-                            <div class="text-display-2 title fw-medium">
-                              <div class="split-text effect-right">Others</div>
-                              <span class="text-body-1">(03)</span>
-                            </div>
-                          </div>
-                          <div
-                            id="collapse-services-2"
-                            class="accordion-collapse collapse"
-                            data-bs-parent="#accordion-services"
-                          >
-                            <div class="list-text">
-                              <div class="text sub-heading">
-                                Imagery & Photography Style
-                              </div>
-                              <div class="text sub-heading">
-                                Time Management
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="more-infor">
-                        <div class="worldwide text-body-2">
-                          <i class="icon icon-global"></i>
-                          Available to <span>Worldwide</span>
-                        </div>
-                        <a class="text-body-1 link" href="#contact">
-                          Contact me
-                          <i class="icon icon-arrow-top-right"></i>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="box-gradient1 img_bg-2"></div>
-          <!-- /section-services -->
-          <!-- section-experiences -->
+    <div id="smooth-wrapper">
+      <div id="smooth-content">
+        <div class="page-content">
+          <!-- Banner -->
           <section
-            class="section-has-dot section-experiences v2"
-            id="experience"
+            class="flex items-center relative bg-[url(../images/background/bg1.png)] z-1 hero-banner style-1"
           >
-            <span></span>
-            <div class="tf-container">
-              <div class="row">
-                <div class="offset-xl-2 col-xl-8 offset-lg-2 col-lg-8">
-                  <div class="wrap-section">
-                    <div class="text-body-2 dot-before subtitle">
-                      Experiences
-                    </div>
-                    <h4 class="desc text-color-change text-tab">
-                      <span></span> Dylan offers more than just a place to live
-                      it’s a space designed to reflect your unique style
-                      inspiration
-                    </h4>
-                    <div class="experiences-wrap">
-                      <div class="item scrolling-effect effectLeft">
-                        <div class="sub-heading text">SAIL Innovation Lab</div>
-                        <div class="job-title">
-                          <h6 class="title">Blockchain Developer</h6>
-                          <div class="text-body-2 time-line type-tags">
-                            May 2025 - Present
-                          </div>
-                        </div>
-                      </div>
-                      <div class="item scrolling-effect effectLeft">
-                        <div class="sub-heading text">Pluralcode Academy</div>
-                        <div class="job-title">
-                          <h6 class="title">Cybersecurity Analyst</h6>
-                          <div class="text-body-2 time-line type-tags">
-                            Jun 2023 - Oct 2024
-                          </div>
-                        </div>
-                      </div>
-                      <div class="item scrolling-effect effectLeft">
-                        <div class="sub-heading text">Roulette Towers</div>
-                        <div class="job-title">
-                          <h6 class="title">Web Developer & IT Support</h6>
-                          <div class="text-body-2 time-line type-tags">
-                            Nov 2018 - Jan 2020
-                          </div>
-                        </div>
-                      </div>
-                      <div class="item scrolling-effect effectLeft">
-                        <div class="sub-heading text">MAYSU Group (NYSC)</div>
-                        <div class="job-title">
-                          <h6 class="title">Data Processing Officer</h6>
-                          <div class="text-body-2 time-line type-tags">
-                            Nov 2016 - Nov 2017
-                          </div>
-                        </div>
-                      </div>
-                      <div class="item scrolling-effect effectLeft">
-                        <div class="sub-heading text">DAPAUL Ventures</div>
-                        <div class="job-title">
-                          <h6 class="title">Logistics Officer</h6>
-                          <div class="text-body-2 time-line type-tags">
-                            Jul 2014 - Nov 2016
-                          </div>
-                        </div>
-                      </div>
-                      <div class="item scrolling-effect effectLeft">
-                        <div class="sub-heading text">Radial Circle</div>
-                        <div class="job-title">
-                          <h6 class="title">I.T Support Intern</h6>
-                          <div class="text-body-2 time-line type-tags">
-                            Apr 2013 - Sep 2013
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-          <!-- /section-experiences -->
-          <!-- section-selected-works -->
-          <section class="section-has-dot section-selected-works" id="works">
-            <span></span>
-            <div class="tf-container">
-              <div class="row">
-                <div class="offset-xl-2 col-xl-8 offset-lg-2 col-lg-8">
-                  <div class="wrap-section">
-                    <div class="banner-slider">
-                      <div class="text-container scroll-banners effect-right">
-                        <span class="banner-text text-display-2 fw-medium"
-                          >Selected Work</span
-                        >
-                        <span class="banner-img"
-                          ><span class="dot-circle"></span
-                        ></span>
-                        <span class="banner-text text-display-2 fw-medium"
-                          >Selected Work</span
-                        >
-                        <span class="banner-img"
-                          ><span class="dot-circle"></span
-                        ></span>
-                        <span class="banner-text text-display-2 fw-medium"
-                          >Selected Work</span
-                        >
-                        <span class="banner-img"
-                          ><span class="dot-circle"></span
-                        ></span>
-                        <span class="banner-text text-display-2 fw-medium"
-                          >Selected Work</span
-                        >
-                        <span class="banner-img"
-                          ><span class="dot-circle"></span
-                        ></span>
-                        <span class="banner-text text-display-2 fw-medium"
-                          >Selected Work</span
-                        >
-                        <span class="banner-img"
-                          ><span class="dot-circle"></span
-                        ></span>
-                        <span class="banner-text text-display-2 fw-medium"
-                          >Selected Work</span
-                        >
-                        <span class="banner-img"
-                          ><span class="dot-circle"></span
-                        ></span>
-                      </div>
-                    </div>
-                    <div class="works-wrap style-1">
-                      <div class="works-item scrolling-effect effectLeft">
-                        <a
-                          class="image"
-                          href="asset/images/section/work-1.png"
-                          data-lightbox="example-1"
-                        >
-                          <img
-                            class="lazyload"
-                            src="asset/images/section/work-1.png"
-                            data-src="asset/images/section/work-1.png"
-                            alt=""
-                          />
-                        </a>
-                        <div class="content">
-                          <div class="infor">
-                            <div class="sub-heading sub">
-                              Blockchain Randomness
-                            </div>
-                            <h3 class="title">
-                              <a
-                                href="https://dice-game-nu-liard.vercel.app/dice"
-                                target="_blank"
-                                >Dice Game Challenge</a
-                              >
-                            </h3>
-                            <a
-                              href="https://dice-game-nu-liard.vercel.app/dice"
-                              class="link date text-body-2 type-tags"
-                              >August 2025</a
-                            >
-                          </div>
-                          <a
-                            href="https://dice-game-nu-liard.vercel.app/dice"
-                            class="btn-links"
-                            target="_blank"
-                          >
-                            <i class="icon icon-arrow-top-right"></i>
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-          <div class="box-gradient1 img_bg-1"></div>
-          <!-- /section-selected-works -->>
-          <!-- section-contact -->
-          <section class="section-has-dot section-contact" id="contact">
-            <span></span>
-            <div class="tf-container">
-              <div class="row">
-                <div class="offset-xl-2 col-xl-8 offset-lg-2 col-lg-8">
-                  <div class="wrap-section">
-                    <div class="section-contact-inner type-lg">
-                      <div class="text-body-2 dot-before subtitle">
-                        Contact Form
-                      </div>
-                      <h1 class="fw-medium heading">Contact For Work</h1>
-                      <form
-                        action="#"
-                        class="form-contact"
-                        id="form-contact"
-                        method="post"
-                      >
-                        <fieldset class="fiel-mail">
-                          <label class="text-xs-2">Your Email</label>
-                          <input
-                            type="email"
-                            name="mail"
-                            id="mail"
-                            placeholder="Enter the Email"
-                            value=""
-                            aria-required="true"
-                            required
-                          />
-                        </fieldset>
-                        <fieldset class="fiel-phone">
-                          <label class="text-xs-2">Your Phone</label>
-                          <input
-                            type="text"
-                            name="phone"
-                            id="phone"
-                            placeholder="Enter your phone number"
-                            value=""
-                            aria-required="true"
-                            required
-                          />
-                        </fieldset>
-                        <fieldset class="fiel-text">
-                          <label class="text-xs-2">Message</label>
-                          <textarea
-                            placeholder=""
-                            aria-required="true"
-                            id="message"
-                            required
-                            name="message"
-                          ></textarea>
-                        </fieldset>
-                        <div class="bot-btn send-wrap">
-                          <button type="submit" class="text-body-2 fw-medium">
-                            <span class="font-poppins flex-grow-1 text-start"
-                              >Send Message</span
-                            >
-                            <i class="icon icon-arrow-top-right"></i>
-                          </button>
-                        </div>
-                      </form>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-          <!-- /section-contact -->
-        </div>
-        <!-- /wrapper-content -->
-      </div>
-      <!-- /main-content -->
-
-      <!-- footer -->
-      <footer class="tf-footer style-2 section-has-dot">
-        <span></span>
-        <div class="tf-container">
-          <div class="row">
-            <div class="offset-xl-2 col-xl-8 offset-lg-2 col-lg-8">
-              <div class="wrap-section">
-                <div class="text-body-2 dot-before subtitle style-center">
-                  Get in touch
-                </div>
-                <div class="avatar text-center">
-                  <div class="image avatar-wrap">
+            <div class="container">
+              <div class="grid grid-cols-12 lg:gap-30">
+                <div
+                  class="lg:col-span-6 col-span-12 sm:pt-180 pt-110 relative z-1"
+                >
+                  <div class="flex items-center gap-5 mb-15">
                     <img
-                      class="lazyload"
-                      src="asset/images/avatar/avatar-1.png"
-                      data-src="asset/images/avatar/avatar-1.png"
-                      alt=""
+                      src="assets/images/Hello.png"
+                      class="size-26 rotate-[35deg] animate-dzRing"
+                      alt="/"
+                    />
+                    <span
+                      class="font-semibold text-2xl text-secondary inline-block"
+                      >Hello, I am</span
+                    >
+                  </div>
+                  <div class="pxl-heading-scroll-effect">
+                    <h1
+                      class="3xl:text-10xl/165 md:text-8xl/95 sm:text-6.5xl/65 text-5xl/50 font-title font-extrabold text-secondary uppercase max-w-600"
+                    >
+                      Olusegun Olajide
+                    </h1>
+                    <p
+                      class="text-gray-600 sm:text-2.5xl text-lg font-medium pb-36 pt-10"
+                    >
+                      Software Developer
+                    </p>
+                  </div>
+                  <div class="xl:pt-150 lg:pt-65 pt-60 pb-40 xl:pb-74">
+                    <span class="text-base text-gray-600 font-medium uppercase"
+                      >FOLLOW ME</span
+                    >
+                    <div
+                      class="flex items-center text-sm text-secondary mt-30 gap-30"
+                    >
+                    <a href="https://wa.me/+2348103211680/" target="_blank">
+                        <i class="fa-brands fa-whatsapp text-sm"></i>
+                      </a>
+                      <a href="mailto:olusegunolajide139@gmail.com" target="_blank">
+                        <i class="fa fa-envelope text-sm"></i>
+                      </a>
+                      <a href="https://www.linkedin.com/in/olusegun-olajide/" target="_blank"
+                        ><i class="fa-brands fa-linkedin-in"></i
+                      ></a>
+                      <a href="https://gist.github.com/SJOG05" target="_blank">
+                        <i class="fa-brands fa-github text-sm"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="absolute -bottom-65 -left-235">
+                    <img src="assets/images/Group.png" alt="/" />
+                  </div>
+                </div>
+                <div class="lg:col-span-6 col-span-12">
+                  <div
+                    class="h-full lg:w-[42vw] lg:float-left flex items-end max-lg:justify-center max-h-999 relative after:absolute after:bg-primary after:top-0 after:bottom-0 lg:after:-left-108 after:z-0 3xl:after:w-650 xxl:after:w-600 xl:after:w-450 lg:after:w-400 after:w-[80%] before:absolute before:-bottom-35 before:-left-133 before:size-60 before:rotate-[39deg] before:z-1 before:bg-white max-lg:after:rounded-tl-full max-lg:after:rounded-tr-full"
+                  >
+                    <img
+                      src="assets/images/banner1.png"
+                      alt="Daniel Bennett"
+                      class="lg:w-full w-[70%] inline-block lg:absolute z-2 max-lg:pt-50"
+                    />
+                    <div
+                      class="item5 skrollable skrollable-between max-xxl:hidden"
+                      data-bottom-top="transform: translateY(-50px)"
+                      data-top-bottom="transform: translateY(50px)"
+                      style="transform: translateY(-12.8719px)"
+                    >
+                      <div
+                        class="word-rotate-box -ml-45 text-row !bg-transparent relative xxl:-right-71 4xl:right-0"
+                      >
+                        <svg
+                          class="absolute rotate-[-6deg] top-18 left-10"
+                          width="73"
+                          height="99"
+                          viewBox="0 0 73 99"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M72.9496 1.40506C72.8656 0.632279 72.1708 0.0726486 71.3996 0.170049C60.5409 1.54147 50.0676 5.10012 40.6147 10.6362C30.7568 16.4095 22.2316 24.2028 15.599 33.5043C8.96632 42.8058 4.37625 53.4052 2.13016 64.6063C-0.0236346 75.3472 0.0246055 86.4084 2.26627 97.1214C2.42548 97.8822 3.18097 98.3568 3.93894 98.1843V98.1843C4.6969 98.0119 5.17028 97.2579 5.01155 96.4969C2.85765 86.1712 2.81443 75.5113 4.89017 65.1597C7.0582 54.3479 11.4888 44.1169 17.8909 35.1386C24.2931 26.1604 32.522 18.6379 42.0373 13.0653C51.1476 7.7298 61.2398 4.29719 71.7038 2.96896C72.475 2.87107 73.0336 2.17783 72.9496 1.40506V1.40506Z"
+                            fill="var(--color-primary)"
+                          />
+                        </svg>
+                        <span class="word-rotate one-third text-bodytext"
+                          >Years of Experiences</span
+                        >
+                        <span
+                          class="counter [animation-direction:reverse] p-100 value"
+                          data-akhi="12"
+                          >12</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Banner End-->
+
+          <!-- Section About -->
+          <div
+            class="xxl:pb-120 xxl:pt-184 md:pt-120 sm:pt-80 pt-30 lg:pb-100 pb-130"
+          >
+            <div class="container">
+              <div class="grid grid-cols-12">
+                <div class="lg:col-span-7 col-span-12">
+                  <div class="pxl-heading-scroll-effect">
+                    <h2
+                      class="xl:text-7xl md:text-6xl sm:text-4.5xl text-4xl text-secondary font-semibold md:mb-40 capitalize heading-text"
+                    >
+                      About Me
+                    </h2>
+                    <div class="relative">
+                      <p
+                        class="xl:text-5xl/65 md:text-4xl/55 sm:text-3xl/50 text-xl/35 font-normal text-secondary relative z-1"
+                      >
+                        Detail-oriented with over 8 years of experience, a
+                        proven knowledge of information technology, network
+                        security and web design aiming to increase my knowledge
+                        and skills to contribute to a healthy and safe cyber
+                        environment.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="lg:col-span-5 col-span-12">
+                  <div
+                    class="xxl:size-400 sm:size-340 size-290 mt-10 relative flex flex-wrap max-xl:mx-auto xl:left-0 sm:-left-66 -left-43 max-xl:-top-60 max-lg:top-0"
+                  >
+                    <div
+                      class="absolute sm:left-10 left-40 xxl:top-0 sm:top-36 top-50 z-10 rounded-full bg-infobg xxl:size-313 sm:size-248 size-170 flex items-center justify-center text-center"
+                    >
+                      <span
+                        class="text-secondary xxl:text-4xl sm:text-3xl text-2xl font-semibold sm:max-w-200 max-w-140 capitalize"
+                        >Software Engineer</span
+                      >
+                    </div>
+                    <div
+                      class="absolute xxl:left-260 sm:left-204 left-165 sm:-bottom-40 -bottom-18 z-0 rounded-full bg-pich xxl:size-313 sm:size-248 size-170 flex items-center justify-center text-center"
+                    >
+                      <span
+                        class="text-secondary xxl:text-4xl sm:text-3xl text-2xl font-semibold sm:max-w-200 max-w-140 capitalize"
+                        >Data Analyst</span
+                      >
+                    </div>
+                    <div
+                      class="absolute right-72 sm:top-248 top-200 z-10 rounded-full bg-lightyellow xxl:size-313 sm:size-248 size-170 flex items-center justify-center text-center"
+                    >
+                      <span
+                        class="text-secondary xxl:text-4xl sm:text-3xl text-2xl font-semibold sm:max-w-200 max-w-140 capitalize"
+                        >Cybersecurity</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Section Services -->
+				<section class="xl:pt-150 md:pt-20 sm:pt-80 relative bg-gradient-to-b from-[#FFFFFF] to-[#F2FBF5]">
+					<div class="container">
+						<div class="grid grid-cols-12 xl:gap-60 gap-30">
+							<div class="xl:col-span-5 lg:col-span-4 col-span-12 max-lg:order-1">
+								<div class="my-sticky overflow-hidden relative after:absolute sm:after:top-200 after:top-87 xl:after:left-0 after:left-1/2 max-xl:after:-translate-x-1/2 after:bg-primary after:z-0 after:size-full after:rounded-tl-full after:rounded-tr-full">
+									<img src="assets/images/Servicesimg1.png" alt="/" class="absolute xl:left-0 lg:left-224 md:left-100 sm:left-50 left-10 sm:top-130 top-0 animate-topshap">
+									<img src="assets/images/Servicesimg2.png" alt="/" class="absolute xl:right-25 lg:right-224 md:right-100 sm:right-50 right-10 sm:top-120 top-0 animate-topshap">
+									<img src="assets/images/Servicesimg.png" alt="/" class="relative z-1 left-1/2 -translate-x-1/2 sm:w-auto w-2/3">
+								</div>
+								<img src="assets/images/Servicesimg3.png" alt="/" class="absolute right-78 top-0 md:block hidden">
+							</div>
+							<div class="xl:col-span-7 lg:col-span-8 col-span-12 lg:pb-120 pb-60">
+								<div class="pxl-heading-scroll-effect flex items-center gap-20 max-xl:my-30 xl:mb-44 xl:ml-80">
+									<img src="assets/images/Maskgroup.png" class="max-sm:size-60" alt="/">
+									<h1 class="xxl:text-7xl/80 md:text-6xl/70 sm:text-4.5xl text-3xl font-semibold text-secondary capitalize heading-text">My Best Services</h1>
+								</div>
+								<div class="grid grid-cols-12 gap-20">
+									<div class="md:col-span-6 col-span-12">
+										<div class="bg-white shadow-shadow-card py-36 px-35 rounded-xl">
+											<div class="size-100 mb-20">
+												<img src="assets/images/Servicescard1.png" alt="/" >
+											</div>
+											<h5 class="text-2.5xl text-secondary font-semibold mb-5 capitalize"><a href="services.html" class="hover:text-primary">Interface Design</a></h5>
+											<p class="xl:text-base text-[13px] font-semibold text-bodytext">Creating visually beautiful and intuitive (UI) that improve the (UX) across several digital platforms</p>
+										</div>
+									</div>
+									<div class="md:col-span-6 col-span-12">
+										<div class="bg-white shadow-shadow-card py-36 px-35 rounded-xl">
+											<div class="size-100 mb-20">
+												<img src="assets/images/Servicescard2.png" alt="/" >
+											</div>
+											<h5 class="text-2.5xl text-secondary font-semibold mb-5 capitalize"><a href="services.html" class="hover:text-primary">Wireframing</a></h5>
+											<p class="xl:text-base text-[13px] font-semibold text-bodytext">Design wireframes and prototypes to refine digital product structure and flow before development.</p>
+										</div>
+									</div>
+									<div class="md:col-span-6 col-span-12">
+										<div class="bg-white shadow-shadow-card py-36 px-35 rounded-xl">
+											<div class="size-100 mb-20">
+												<img src="assets/images/Servicescard3.png" alt="/" >
+											</div>
+											<h5 class="text-2.5xl text-secondary font-semibold mb-5 capitalize"><a href="services.html" class="hover:text-primary">Usability Testing</a></h5>
+											<p class="xl:text-base text-[13px] font-semibold text-bodytext">Observing real-world users engage with prototypes or finished items to assess design success.</p>
+										</div>
+									</div>
+									<div class="md:col-span-6 col-span-12">
+										<div class="bg-white shadow-shadow-card py-36 px-35 rounded-xl">
+											<div class="size-100 mb-20">
+												<img src="assets/images/Servicescard4.png" alt="/" >
+											</div>
+											<h5 class="text-2.5xl text-secondary font-semibold mb-5 capitalize"><a href="services.html" class="hover:text-primary">Visual Design</a></h5>
+											<p class="xl:text-base text-[13px] font-semibold text-bodytext">Applying graphic design principles for visually appealing interfaces: color, typography, iconography.</p>
+										</div>
+									</div>
+									<div class="md:col-span-6 col-span-12">
+										<div class="bg-white shadow-shadow-card py-36 px-35 rounded-xl">
+											<div class="size-100 mb-20">
+												<img src="assets/images/Servicescard5.png" alt="/" >
+											</div>
+											<h5 class="text-2.5xl text-secondary font-semibold mb-5 capitalize"><a href="services.html" class="hover:text-primary">App Design</a></h5>
+											<p class="xl:text-base text-[13px] font-semibold text-bodytext">We ensure your app stands out with intuitive designs, engaging users from concept to prototype.</p>
+										</div>
+									</div>
+									<div class="md:col-span-6 col-span-12">
+										<div class="bg-white shadow-shadow-card py-36 px-35 rounded-xl">
+											<div class="size-100 mb-20">
+												<img src="assets/images/Servicescard6.png" alt="/" >
+											</div>
+											<h5 class="text-2.5xl text-secondary font-semibold mb-5 capitalize"><a href="services.html" class="hover:text-primary">Content Strategy</a></h5>
+											<p class="xl:text-base text-[13px] font-semibold text-bodytext">Planning and generating content that helps the user achieve their goals and improves their overall experience.</p>
+										</div>
+									</div>
+								</div>	
+							</div>
+						</div>
+					</div>
+				</section>
+			<!-- Section Services End -->
+<!-- Section Skills you -->
+          <section class="sm:pt-100 pt-50 relative">
+            <div class="container">
+              <div class="text-center xl:mb-77 mb-40 pxl-heading-scroll-effect">
+                <img
+                  src="assets/images/logo/wave2.png"
+                  class="mx-auto animate-topshap"
+                  alt="/"
+                />
+                <h1
+                  class="xl:text-7xl/80 md:text-6xl/70 sm:text-4.5xl text-4xl font-semibold text-secondary heading-text"
+                >
+                  Here’s how I can<br />
+                  help you
+                </h1>
+              </div>
+              <div class="relative max-xxl:overflow-hidden">
+                <img
+                  src="assets/images/logo/icongroup1.png"
+                  class="absolute -right-150 animate-topshap max-xl:hidden"
+                  alt="/"
+                />
+                <img
+                  src="assets/images/logo/icongroup2.png"
+                  class="absolute -left-150 animate-topshap max-xl:hidden"
+                  alt="/"
+                />
+                <div
+                  class="max-w-1000 mx-auto h-720 max-lg:-mt-170 max-md:-mt-270 max-sm:-mt-430 overflow-hidden relative flex items-end justify-center z-1"
+                >
+                  <div
+                    class="absolute inset-0 top-[62%] -z-1 flex items-end justify-center lg:scale-none md:scale-[0.80] sm:scale-[0.73] scale-[0.67]"
+                  >
+                    <img
+                      src="assets/images/svg/circle.svg"
+                      class="max-md:w-532 max-sm:w-335"
+                      alt="/"
                     />
                   </div>
-                  <h6 class="name fw-medium">Olusegun Olajide</h6>
-                  <div class="meta text-body-2">Ceo of Jide Inc</div>
-                </div>
-                <a href="#contact" class="cta">
-                  <!-- <div class="text-signature">Jayden</div> -->
-                  <div class="infiniteslide_wrap cta-infiniteslide style-1">
-                    <div class="infiniteslide">
-                      <div class="marquee-child-item">
-                        <div class="text-display-2">Book A Call</div>
+                  <div class="absolute inset-0 -z-1 flex justify-center">
+                    <div
+                      class="relative lg:top-165 md:top-210 sm:top-260 top-330 lg:scale-none md:scale-[0.89] sm:scale-[0.79] scale-[0.6]"
+                      id="chart"
+                    ></div>
+                  </div>
+                  <img
+                    src="assets/images/swiper1.png"
+                    class="absolute max-sm:w-330 max-md:top-180 max-sm:top-335 lg:scale-none md:scale-[0.65] sm:scale-[0.5] scale-[0.45]"
+                    alt="/"
+                  />
+                  <div
+                    class="bg-white shadow-googal-card rounded-2xl sm:pt-20 pt-10 sm:pb-65 pb-55 -bottom-45 left-1/2 -translate-x-1/2 flex items-center justify-center lg:w-585 sm:w-500 w-300 absolute"
+                  >
+                    <div
+                      class="flex items-center justify-end sm:gap-20 gap-10 border-r border-black/20 sm:px-34 px-20 py-5 flex-1"
+                    >
+                      <span
+                        class="sm:text-2xxl text-md font-semibold text-secondary tech-title"
+                        >Blockchain</span
+                      >
+                      <img
+                        class="tech-img sm:size-60 size-35"
+                        src="assets/images/logo/blockchain.png"
+                        alt="/"
+                      />
+                    </div>
+                    <span
+                      class="sm:text-[46px] text-2xl font-bold text-secondary sm:pl-34 pl-20 flex-1 tech-progress"
+                      >85%</span
+                    >
+                  </div>
+
+                  <div
+                    class="tech-wrapper absolute inset-0 before:absolute before:size-946 before:rounded-full lg:top-40 md:top-55 sm:top-80 top-120 before:border-2 before:left-1/2 before:-translate-x-1/2 before:border-dashed before:border-[#E4E4E4] before:-z-1 before:lg:scale-none before:md:scale-[0.70] before:sm:scale-[0.50] before:scale-[0.30]"
+                  >
+                    <div
+                      class="tech-list size-full relative scale-[0.30] lg:scale-none md:scale-[0.70] sm:scale-[0.50] max-lg:top-55 max-md:top-90 max-sm:top-140 max-md:-left-5"
+                      style="--total: 8"
+                    >
+                      <div
+                        class="tech-item"
+                        data-title="Python"
+                        data-progress="75"
+                        style="--i: 0"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/python.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="dot"></div>
+                      <div
+                        class="tech-item"
+                        data-title="React"
+                        data-progress="87"
+                        style="--i: 1"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/react.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="text-display-2">Book A Call</div>
+                      <div
+                        class="tech-item"
+                        data-title="Javascript"
+                        data-progress="88"
+                        style="--i: 2"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/js.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="dot"></div>
+                      <div
+                        class="tech-item"
+                        data-title="Ethers.js"
+                        data-progress="88"
+                        style="--i: 3"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/ethers.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="text-display-2">Book A Call</div>
+                      <div
+                        class="tech-item"
+                        data-title="Microsoft Office"
+                        data-progress="100"
+                        style="--i: 4"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/microsoft.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="dot"></div>
+                      <div
+                        class="tech-item"
+                        data-title="HTML"
+                        data-progress="100"
+                        style="--i: 5"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/html5.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="text-display-2">Book A Call</div>
+                      <div
+                        class="tech-item"
+                        data-title="Solidity"
+                        data-progress="78"
+                        style="--i: 6"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/solidity.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="dot"></div>
+                      <div
+                        class="tech-item"
+                        data-title="Hardhat"
+                        data-progress="79"
+                        style="--i: 7"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/hardhat.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="text-display-2">Book A Call</div>
+                      <div
+                        class="tech-item"
+                        data-title="SQL"
+                        data-progress="85"
+                        style="--i: 7"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/sql.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="dot"></div>
+                      <div
+                        class="tech-item"
+                        data-title="Tableau"
+                        data-progress="85"
+                        style="--i: 7"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/tableau.png"
+                          alt="/"
+                        />
                       </div>
-                      <div class="marquee-child-item">
-                        <div class="text-display-2">Book A Call</div>
-                      </div>
-                      <div class="marquee-child-item">
-                        <div class="dot"></div>
+                      <div
+                        class="tech-item"
+                        data-title="CSS"
+                        data-progress="85"
+                        style="--i: 7"
+                      >
+                        <img
+                          class="-rotate-90 max-sm:scale-[1.5]"
+                          src="assets/images/logo/css.png"
+                          alt="/"
+                        />
                       </div>
                     </div>
-                  </div>
-                </a>
-                <ul class="social-links justify-content-center">
-                  <li>
-                    <a href="https://wa.me/+2348103211680/" target="_blank">
-                      <i class="icon icon-whatsapp"></i>
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://gist.github.com/SJOG05" target="_blank"
-                      ><i class="icon icon-github"></i
-                    ></a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.linkedin.com/in/olusegun-olajide/"
-                      target="_blank"
-                      ><i class="icon icon-linkedin-in"></i
-                    ></a>
-                  </li>
-                </ul>
-                <div class="coppyright">
-                  <!-- <i class="icon icon-global"></i> -->
-                  <div class="text-body-3 font-poppins">
-                    © 2025
-                    <span class="text-white"
-                      ><a href="/">Olusegun.</a> All right reserved.</span
-                    >
                   </div>
                 </div>
               </div>
             </div>
-          </div>
+          </section>
+          <!-- Section Skills You End -->
+          <!-- Section Team Card -->
+          <section
+            class="md:py-120 sm:py-80 py-50 relative bg-[url(../images/about-us/img1.png)] bg-no-repeat bg-cover after:absolute after:inset-0 after:bg-primary after:mix-blend-multiply after:-z-1 z-1"
+          >
+            <div class="timeline-wrapper style-1">
+              <div class="container">
+                <div class="text-center pxl-heading-scroll-effect">
+                  <h2
+                    class="xl:text-7xl md:text-6xl sm:text-4.5xl text-4xl text-secondary font-semibold xl:mb-66 sm:mb-35 mb-20 heading-text"
+                  >
+                    The path I’ve taken
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="lg:before:absolute lg:before:h-2 lg:before:w-full lg:before:bg-black relative lg:before:top-310 lg:before:left-0"
+              >
+                <div class="container">
+                  <div class="flex flex-wrap justify-center -mx-10">
+                    <div class="lg:w-1/3 px-10">
+                      <div
+                        class="bg-white rounded-2xl p-30 cardafter sm:mb-40 mb-20 relative z-1 min-h-270 flex flex-col"
+                      >
+                        <div class="flex items-center gap-10 mb-15">
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >SAIL Innovation Lab</a
+                          >
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >May 2025 – Present</a
+                          >
+                        </div>
+                        <h5 class="text-secondary text-2xl font-bold mb-10">
+                          Blockchain Developer
+                        </h5>
+                        <p class="text-bodytext font-medium text-base mb-20">
+                          Spearhead the development and implementation of
+                          cutting-edge blockchain solutions, ensuring secure and
+                          efficient transactions.
+                        </p>
+                        <ul
+                          class="dz-meta flex gap-41 mt-auto text-base font-medium"
+                        >
+                          <li class="flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M13.3333 6.66659C13.3333 9.99525 9.64066 13.4619 8.40066 14.5326C8.28514 14.6194 8.14452 14.6664 7.99999 14.6664C7.85546 14.6664 7.71484 14.6194 7.59932 14.5326C6.35932 13.4619 2.66666 9.99525 2.66666 6.66659C2.66666 5.2521 3.22856 3.89554 4.22875 2.89535C5.22895 1.89516 6.5855 1.33325 7.99999 1.33325C9.41448 1.33325 10.771 1.89516 11.7712 2.89535C12.7714 3.89554 13.3333 5.2521 13.3333 6.66659Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M8 8.66675C9.10457 8.66675 10 7.77132 10 6.66675C10 5.56218 9.10457 4.66675 8 4.66675C6.89543 4.66675 6 5.56218 6 6.66675C6 7.77132 6.89543 8.66675 8 8.66675Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Lagos, Nigeria</a
+                            >
+                          </li>
+                          <li class="relative z-1 flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M8 8H8.00667"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M10.6666 3.99992V2.66659C10.6666 2.31296 10.5262 1.97382 10.2761 1.72378C10.0261 1.47373 9.68694 1.33325 9.33331 1.33325H6.66665C6.31302 1.33325 5.97389 1.47373 5.72384 1.72378C5.47379 1.97382 5.33331 2.31296 5.33331 2.66659V3.99992"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M14.6666 8.66675C12.6885 9.97273 10.3703 10.6689 7.99998 10.6689C5.62961 10.6689 3.31145 9.97273 1.33331 8.66675"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M13.3333 4H2.66665C1.93027 4 1.33331 4.59695 1.33331 5.33333V12C1.33331 12.7364 1.93027 13.3333 2.66665 13.3333H13.3333C14.0697 13.3333 14.6666 12.7364 14.6666 12V5.33333C14.6666 4.59695 14.0697 4 13.3333 4Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Internship</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="lg:w-1/3 px-10">
+                      <div
+                        class="bg-white rounded-2xl p-30 cardafter sm:mb-40 mb-20 relative z-1 min-h-270 flex flex-col"
+                      >
+                        <div class="flex items-center gap-10 mb-15">
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >Pluralcode Academy</a
+                          >
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >Jun 2024 - Oct 2024</a
+                          >
+                        </div>
+                        <h5 class="text-secondary text-2xl font-bold mb-10">
+                          Cybersecurity Analyst
+                        </h5>
+                        <p class="text-bodytext font-medium text-base mb-20">
+                          Cut sniffing and spoofing attacks to zero by
+                          implementing scheduled updates for Wifi softwares,
+                          firmware, and hardware.
+                        </p>
+                        <ul
+                          class="dz-meta flex gap-41 mt-auto text-base font-medium"
+                        >
+                          <li class="flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M13.3333 6.66659C13.3333 9.99525 9.64066 13.4619 8.40066 14.5326C8.28514 14.6194 8.14452 14.6664 7.99999 14.6664C7.85546 14.6664 7.71484 14.6194 7.59932 14.5326C6.35932 13.4619 2.66666 9.99525 2.66666 6.66659C2.66666 5.2521 3.22856 3.89554 4.22875 2.89535C5.22895 1.89516 6.5855 1.33325 7.99999 1.33325C9.41448 1.33325 10.771 1.89516 11.7712 2.89535C12.7714 3.89554 13.3333 5.2521 13.3333 6.66659Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M8 8.66675C9.10457 8.66675 10 7.77132 10 6.66675C10 5.56218 9.10457 4.66675 8 4.66675C6.89543 4.66675 6 5.56218 6 6.66675C6 7.77132 6.89543 8.66675 8 8.66675Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Lagos, Nigeria</a
+                            >
+                          </li>
+                          <li class="relative z-1 flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M8 8H8.00667"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M10.6666 3.99992V2.66659C10.6666 2.31296 10.5262 1.97382 10.2761 1.72378C10.0261 1.47373 9.68694 1.33325 9.33331 1.33325H6.66665C6.31302 1.33325 5.97389 1.47373 5.72384 1.72378C5.47379 1.97382 5.33331 2.31296 5.33331 2.66659V3.99992"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M14.6666 8.66675C12.6885 9.97273 10.3703 10.6689 7.99998 10.6689C5.62961 10.6689 3.31145 9.97273 1.33331 8.66675"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M13.3333 4H2.66665C1.93027 4 1.33331 4.59695 1.33331 5.33333V12C1.33331 12.7364 1.93027 13.3333 2.66665 13.3333H13.3333C14.0697 13.3333 14.6666 12.7364 14.6666 12V5.33333C14.6666 4.59695 14.0697 4 13.3333 4Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Full-Time</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="lg:w-1/3 px-10">
+                      <div
+                        class="bg-white rounded-2xl p-30 cardafter sm:mb-40 mb-20 relative z-1 min-h-270 flex flex-col"
+                      >
+                        <div class="flex items-center gap-10 mb-15">
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >Roulette Towers</a
+                          >
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >Nov 2018 – Jan 2020</a
+                          >
+                        </div>
+                        <h5 class="text-secondary text-2xl font-bold mb-10">
+                          Web Developer & IT Support
+                        </h5>
+                        <p class="text-bodytext font-medium text-base mb-20">
+                          Design, build, or maintain web sites, using authoring
+                          or scripting languages, content creation tools,
+                          management tools, and digital media.
+                        </p>
+                        <ul
+                          class="dz-meta flex gap-41 mt-auto text-base font-medium"
+                        >
+                          <li class="flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M13.3333 6.66659C13.3333 9.99525 9.64066 13.4619 8.40066 14.5326C8.28514 14.6194 8.14452 14.6664 7.99999 14.6664C7.85546 14.6664 7.71484 14.6194 7.59932 14.5326C6.35932 13.4619 2.66666 9.99525 2.66666 6.66659C2.66666 5.2521 3.22856 3.89554 4.22875 2.89535C5.22895 1.89516 6.5855 1.33325 7.99999 1.33325C9.41448 1.33325 10.771 1.89516 11.7712 2.89535C12.7714 3.89554 13.3333 5.2521 13.3333 6.66659Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M8 8.66675C9.10457 8.66675 10 7.77132 10 6.66675C10 5.56218 9.10457 4.66675 8 4.66675C6.89543 4.66675 6 5.56218 6 6.66675C6 7.77132 6.89543 8.66675 8 8.66675Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Lagos, Nigeria</a
+                            >
+                          </li>
+                          <li class="relative z-1 flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M8 8H8.00667"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M10.6666 3.99992V2.66659C10.6666 2.31296 10.5262 1.97382 10.2761 1.72378C10.0261 1.47373 9.68694 1.33325 9.33331 1.33325H6.66665C6.31302 1.33325 5.97389 1.47373 5.72384 1.72378C5.47379 1.97382 5.33331 2.31296 5.33331 2.66659V3.99992"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M14.6666 8.66675C12.6885 9.97273 10.3703 10.6689 7.99998 10.6689C5.62961 10.6689 3.31145 9.97273 1.33331 8.66675"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M13.3333 4H2.66665C1.93027 4 1.33331 4.59695 1.33331 5.33333V12C1.33331 12.7364 1.93027 13.3333 2.66665 13.3333H13.3333C14.0697 13.3333 14.6666 12.7364 14.6666 12V5.33333C14.6666 4.59695 14.0697 4 13.3333 4Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Full-Time</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="lg:w-1/3 px-10">
+                      <div
+                        class="bg-white rounded-2xl p-30 cardafter max-xl:mt-40 max-lg:mt-0 bottom relative z-1 min-h-270 flex flex-col"
+                      >
+                        <div class="flex items-center gap-10 mb-15">
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >MAYSU Group (NYSC)</a
+                          >
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >Nov.2016 – Nov. 2017</a
+                          >
+                        </div>
+                        <h5 class="text-secondary text-2xl font-bold mb-10">
+                          Data Processing Officer
+                        </h5>
+                        <p class="text-bodytext font-medium text-base mb-20">
+                          Direct daily operations of department, analysing
+                          workflow, establishing priorities, developing
+                          standards and setting deadlines.
+                        </p>
+                        <ul
+                          class="dz-meta flex gap-41 mt-auto text-base font-medium"
+                        >
+                          <li class="flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M13.3333 6.66659C13.3333 9.99525 9.64066 13.4619 8.40066 14.5326C8.28514 14.6194 8.14452 14.6664 7.99999 14.6664C7.85546 14.6664 7.71484 14.6194 7.59932 14.5326C6.35932 13.4619 2.66666 9.99525 2.66666 6.66659C2.66666 5.2521 3.22856 3.89554 4.22875 2.89535C5.22895 1.89516 6.5855 1.33325 7.99999 1.33325C9.41448 1.33325 10.771 1.89516 11.7712 2.89535C12.7714 3.89554 13.3333 5.2521 13.3333 6.66659Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M8 8.66675C9.10457 8.66675 10 7.77132 10 6.66675C10 5.56218 9.10457 4.66675 8 4.66675C6.89543 4.66675 6 5.56218 6 6.66675C6 7.77132 6.89543 8.66675 8 8.66675Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Nigeria</a
+                            >
+                          </li>
+                          <li class="relative z-1 flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M8 8H8.00667"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M10.6666 3.99992V2.66659C10.6666 2.31296 10.5262 1.97382 10.2761 1.72378C10.0261 1.47373 9.68694 1.33325 9.33331 1.33325H6.66665C6.31302 1.33325 5.97389 1.47373 5.72384 1.72378C5.47379 1.97382 5.33331 2.31296 5.33331 2.66659V3.99992"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M14.6666 8.66675C12.6885 9.97273 10.3703 10.6689 7.99998 10.6689C5.62961 10.6689 3.31145 9.97273 1.33331 8.66675"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M13.3333 4H2.66665C1.93027 4 1.33331 4.59695 1.33331 5.33333V12C1.33331 12.7364 1.93027 13.3333 2.66665 13.3333H13.3333C14.0697 13.3333 14.6666 12.7364 14.6666 12V5.33333C14.6666 4.59695 14.0697 4 13.3333 4Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >NYSC</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="lg:w-1/3 px-10">
+                      <div
+                        class="bg-white rounded-2xl p-30 cardafter max-xl:mt-40 max-sm:!mt-0 bottom relative z-1 min-h-270 flex flex-col"
+                      >
+                        <div class="flex items-center gap-10 mb-15">
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >DAPAUL Ventures</a
+                          >
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >July 2014 – Nov. 2016</a
+                          >
+                        </div>
+                        <h5 class="text-secondary text-2xl font-bold mb-10">
+                          Logistics Officer
+                        </h5>
+                        <p class="text-bodytext font-medium text-base mb-20">
+                          Supervise the activities of workers engaged in receiving and shipping products and
+materials.
+                        </p>
+                        <ul
+                          class="dz-meta flex gap-41 mt-auto text-base font-medium"
+                        >
+                          <li class="flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M13.3333 6.66659C13.3333 9.99525 9.64066 13.4619 8.40066 14.5326C8.28514 14.6194 8.14452 14.6664 7.99999 14.6664C7.85546 14.6664 7.71484 14.6194 7.59932 14.5326C6.35932 13.4619 2.66666 9.99525 2.66666 6.66659C2.66666 5.2521 3.22856 3.89554 4.22875 2.89535C5.22895 1.89516 6.5855 1.33325 7.99999 1.33325C9.41448 1.33325 10.771 1.89516 11.7712 2.89535C12.7714 3.89554 13.3333 5.2521 13.3333 6.66659Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M8 8.66675C9.10457 8.66675 10 7.77132 10 6.66675C10 5.56218 9.10457 4.66675 8 4.66675C6.89543 4.66675 6 5.56218 6 6.66675C6 7.77132 6.89543 8.66675 8 8.66675Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Lagos, Nigeria</a
+                            >
+                          </li>
+                          <li class="relative z-1 flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M8 8H8.00667"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M10.6666 3.99992V2.66659C10.6666 2.31296 10.5262 1.97382 10.2761 1.72378C10.0261 1.47373 9.68694 1.33325 9.33331 1.33325H6.66665C6.31302 1.33325 5.97389 1.47373 5.72384 1.72378C5.47379 1.97382 5.33331 2.31296 5.33331 2.66659V3.99992"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M14.6666 8.66675C12.6885 9.97273 10.3703 10.6689 7.99998 10.6689C5.62961 10.6689 3.31145 9.97273 1.33331 8.66675"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M13.3333 4H2.66665C1.93027 4 1.33331 4.59695 1.33331 5.33333V12C1.33331 12.7364 1.93027 13.3333 2.66665 13.3333H13.3333C14.0697 13.3333 14.6666 12.7364 14.6666 12V5.33333C14.6666 4.59695 14.0697 4 13.3333 4Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Full-Time</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="lg:w-1/3 px-10">
+                      <div
+                        class="bg-white rounded-2xl p-30 cardafter max-xl:mt-40 max-sm:!mt-0 bottom relative z-1 min-h-270 flex flex-col"
+                      >
+                        <div class="flex items-center gap-10 mb-15">
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >Radial Circle</a
+                          >
+                          <a
+                            href="javascript:void(0);"
+                            class="bg-secondary/10 py-5 px-12 text-sm font-semibold text-secondary flex-inline items-center rounded-lg hover:bg-primary duration-500"
+                            >April 2013 – Sept. 2013</a
+                          >
+                        </div>
+                        <h5 class="text-secondary text-2xl font-bold mb-10">
+                          I.T. Support Intern
+                        </h5>
+                        <p class="text-bodytext font-medium text-base mb-20">
+                          Diagnose, troubleshoot, and resolve hardware, software, or other network and system
+problems, and replace defective components.
+                        </p>
+                        <ul
+                          class="dz-meta flex gap-41 mt-auto text-base font-medium"
+                        >
+                          <li class="flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M13.3333 6.66659C13.3333 9.99525 9.64066 13.4619 8.40066 14.5326C8.28514 14.6194 8.14452 14.6664 7.99999 14.6664C7.85546 14.6664 7.71484 14.6194 7.59932 14.5326C6.35932 13.4619 2.66666 9.99525 2.66666 6.66659C2.66666 5.2521 3.22856 3.89554 4.22875 2.89535C5.22895 1.89516 6.5855 1.33325 7.99999 1.33325C9.41448 1.33325 10.771 1.89516 11.7712 2.89535C12.7714 3.89554 13.3333 5.2521 13.3333 6.66659Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M8 8.66675C9.10457 8.66675 10 7.77132 10 6.66675C10 5.56218 9.10457 4.66675 8 4.66675C6.89543 4.66675 6 5.56218 6 6.66675C6 7.77132 6.89543 8.66675 8 8.66675Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Lagos, Nigeria</a
+                            >
+                          </li>
+                          <li class="relative z-1 flex items-center">
+                            <svg
+                              class="mr-5 text-black"
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M8 8H8.00667"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M10.6666 3.99992V2.66659C10.6666 2.31296 10.5262 1.97382 10.2761 1.72378C10.0261 1.47373 9.68694 1.33325 9.33331 1.33325H6.66665C6.31302 1.33325 5.97389 1.47373 5.72384 1.72378C5.47379 1.97382 5.33331 2.31296 5.33331 2.66659V3.99992"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M14.6666 8.66675C12.6885 9.97273 10.3703 10.6689 7.99998 10.6689C5.62961 10.6689 3.31145 9.97273 1.33331 8.66675"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                              <path
+                                d="M13.3333 4H2.66665C1.93027 4 1.33331 4.59695 1.33331 5.33333V12C1.33331 12.7364 1.93027 13.3333 2.66665 13.3333H13.3333C14.0697 13.3333 14.6666 12.7364 14.6666 12V5.33333C14.6666 4.59695 14.0697 4 13.3333 4Z"
+                                stroke="#181D19"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                            <a href="javascript:void(0);" class="text-black"
+                              >Full-Time</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Section Team Card End -->
+
+          <!-- Section Service Card -->
+          <section
+            class="content-inner-2 lg:py-120 py-60 relative sticky-content-section top-gradient visiting-card"
+          >
+            <div class="sticky-content max-sm:pt-0 overflow-hidden">
+              <div
+                class="dz-marquee style-1 xl:h-650 md:h-500 sm:h-400 h-250 !sticky top-0 max-md:-mt-50"
+              >
+                <div
+                  class="des-text-moving-area black-bg-4 sm:pt-100 pt-80 md:pb-160 sm:pb-100 pb-50"
+                >
+                  <div class="des-text-moving-top moving-text max-sm:w-800">
+                    <div
+                      class="des-text-item wrapper-text flex items-center justify-center text-center sm:gap-80 gap-40 mx-auto"
+                    >
+                      <span
+                        class="text-black relative xl:text-[300px] md:text-[160px] sm:text-[130px] text-[60px] whitespace-normal uppercase font-bold"
+                        >WORK</span
+                      >
+                      <span
+                        class="text-black/5 relative xl:text-[300px] md:text-[160px] sm:text-[130px] text-[60px] whitespace-normal uppercase font-bold"
+                        >WORK</span
+                      >
+                      <span
+                        class="text-black relative xl:text-[300px] md:text-[160px] sm:text-[130px] text-[60px] whitespace-normal uppercase font-bold"
+                        >WORK</span
+                      >
+                      <span
+                        class="text-black/5 relative xl:text-[300px] md:text-[160px] sm:text-[130px] text-[60px] whitespace-normal uppercase font-bold"
+                        >WORK</span
+                      >
+                      <span
+                        class="text-black relative xl:text-[300px] md:text-[160px] sm:text-[130px] text-[60px] whitespace-normal uppercase font-bold"
+                        >WORK</span
+                      >
+                      <span
+                        class="text-black/5 relative xl:text-[300px] md:text-[160px] sm:text-[130px] text-[60px] whitespace-normal uppercase font-bold"
+                        >WORK</span
+                      >
+                    </div>
+                  </div>
+                </div>
+                <!-- text moving area end -->
+              </div>
+            </div>
+            <div class="container relative z-1 content-over">
+              <div
+                class="flex flex-wrap justify-between lg:gap-y-100 sm:gap-y-40 gap-y-20"
+              >
+                <div
+                  class="lg:w-[41.65%] sm:w-[43.65%] w-full relative overflow-hidden group flex items-center justify-center after:absolute after:top-0 after:left-0 after:w-full after:h-0 after:opacity-0 after:bg-black/50 after:z-0 after:duration-[.5s] hover:after:opacity-50 hover:after:h-full max-lg:!transform-none"
+                  data-speed="1.2"
+                >
+                  <img
+                    class="skew-img w-full"
+                    src="assets/images/dice.png"
+                    alt="/"
+                  />
+                  <span
+                    class="bg-primary px-20 py-11 text-base font-medium -top-50 left-0 absolute group-hover:top-0 duration-500 z-1"
+                    >Graphics</span
+                  >
+                  <a
+                    href="https://dice-game-nu-liard.vercel.app/dice"
+                    class="text-white title-hover lg:text-6xl text-3xl font-bold absolute -bottom-100 group-hover:bottom-[40%] duration-500 z-1"
+                    target="_blank"
+                    >Blockchain Randomness
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Section Visiting Card End -->
+
+          <!-- Footer -->
+          <footer
+            class="footer-1 relative bg-[url(../images/background/bg2.png)] bg-secondary z-1"
+          >
+            <div class="container xl:pt-153 xl:pb-116 md:py-80 py-40">
+              <div class="grid grid-cols-12 xl:gap-100">
+                <div class="lg:col-span-7 col-span-12 flex flex-col">
+                  <div class="xl:flex items-center relative xl:max-w-700">
+                    <h2
+                      class="font-medium text-white xxl:text-7.7xl/95 xl:text-7xxl/80 md:text-4.5xl/50 text-4xl/50"
+                    >
+                      Let’s work together!
+                    </h2>
+                    <div
+                      class="absolute xl:-right-95 max-lg:right-0 max-lg:-bottom-65 flex max-md:hidden overflow-hidden max-xl:-bottom-200"
+                    >
+                      <a
+                        href="/"
+                        class="word-rotate-box -ml-45 text-row animate-rotate"
+                      >
+                        <span class="word-rotate">lets's work together!</span>
+                        <svg
+                          class="block animate-rotate [animation-direction:reverse] badge__emoji"
+                          width="90"
+                          height="90"
+                          viewBox="0 0 90 90"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M26.25 63.75L63.75 26.25"
+                            stroke="#1C1A1B"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M26.25 26.25H63.75V63.75"
+                            stroke="#1C1A1B"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                  <a
+                    href="mailto:olusegunolajide139@gmail.com"
+                    class="font-normal text-primary xxl:text-7.7xl/95 xl:text-7xxl/80 md:text-4.5xl/50 text-4xl/50 leading-none -mb-15 mt-auto"
+                    >olusegunolajide139@gmail.com</a
+                  >
+                </div>
+                <div class="lg:col-span-5 col-span-12 xl:ml-80 max-lg:mt-45">
+                  <h3 class="text-white font-semibold text-2xl mb-16">
+                    Contact Me
+                  </h3>
+                  <form
+                    class="dzSubscribe"
+                    method="post"
+                    action="#"
+                  >
+                    <div class="dzSubscribeMsg"></div>
+                    <div class="dzFormMsg"></div>
+
+                    <div class="grid grid-cols-12">
+                      <div class="col-span-12 mb-20 hover-box">
+                        <div class="relative w-full">
+                          <label for="CompanyName" class="hidden"></label>
+                          <input
+                            required
+                            name="dzName"
+                            id="CompanyName"
+                            type="text"
+                            class="form-control"
+                            placeholder="Company name"
+                          />
+                        </div>
+                      </div>
+                      <div class="col-span-12 mb-20 hover-box">
+                        <div class="relative w-full">
+                          <label for="emailaddress" class="hidden"></label>
+                          <input
+                            required
+                            name="dzEmail"
+                            required="required"
+                            type="email"
+                            class="form-control"
+                            placeholder="Your email address"
+                          />
+                        </div>
+                      </div>
+                      </div>
+                      <div class="col-span-12 mb-10 hover-box">
+                        <div class="floating-underline relative w-full">
+                          <textarea
+                            required
+                            name="dzMessage"
+                            class="form-control"
+                            rows="5"
+                            placeholder="Message"
+                          ></textarea>
+                        </div>
+                      </div>
+                      <div class="col-span-12">
+                        <button
+                          href="javascript:void(0);"
+                          type="button"
+                          name="submit"
+                          value="submit"
+                          class="btn btn-secondary w-full inline-flex items-center text-center justify-center gap-15"
+                        >
+                          Message
+                          <svg
+                            width="19"
+                            height="18"
+                            viewBox="0 0 19 18"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M0.789062 9C0.789062 11.3869 1.73727 13.6761 3.4251 15.364C5.11293 17.0518 7.40211 18 9.78906 18C12.176 18 14.4652 17.0518 16.153 15.364C17.8409 13.6761 18.7891 11.3869 18.7891 9C18.7891 6.61305 17.8409 4.32387 16.153 2.63604C14.4652 0.948211 12.176 -4.97739e-07 9.78906 -3.93402e-07C7.40211 -2.89066e-07 5.11293 0.948211 3.4251 2.63604C1.73727 4.32387 0.789062 6.61305 0.789062 9ZM14.6863 9.39726L10.7488 13.3348C10.5871 13.4965 10.3445 13.5422 10.1371 13.4578C9.92969 13.3734 9.78906 13.166 9.78906 12.9375L9.78906 10.6875L6.41406 10.6875C5.7918 10.6875 5.28906 10.1848 5.28906 9.5625L5.28906 8.4375C5.28906 7.81523 5.7918 7.3125 6.41406 7.3125L9.78906 7.3125L9.78906 5.0625C9.78906 4.83398 9.92617 4.63008 10.1371 4.54219C10.348 4.4543 10.5906 4.50352 10.7488 4.66523L14.6863 8.60273C14.9043 8.8207 14.9043 9.1793 14.6863 9.39726Z"
+                              fill="#111412"
+                            ></path>
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+            <div class="footer-bottom">
+              <div class="container">
+                <div class="py-30 border-t border-white/20">
+                  <div class="grid grid-cols-12">
+                    <div class="md:col-span-6 col-span-12 md:text-start">
+                      <div class="widget widget_services">
+                        <ul
+                          class="list-hover1 flex items-center xl:gap-35 sm:gap-10 gap-5"
+                        >
+                          <li>
+                            © 2025
+                          </li>
+                          <li>
+                            Olusegun.</a> All right reserved.
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="md:col-span-6 col-span-12 md:ml-auto">
+                      <ul
+                        class="list-hover1 flex items-center gap-20 social-icon"
+                      >
+                        <li>
+                          <span
+                            class="text-white/30 text-xl font-normal capitalize"
+                            >Follow Me:</span
+                          >
+                        </li>
+                        <li>
+                          <a href="https://www.linkedin.com/" target="_blank">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://twitter.com/" target="_blank">
+                            <i class="fa-brands fa-x-twitter text-sm"></i>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://dribbble.com/" target="_blank">
+                            <i class="fa-brands fa-dribbble text-sm"></i>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://www.facebook.com/" target="_blank">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://www.behance.net/" target="_blank">
+                            <i class="fa-brands fa-behance text-sm"></i>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </footer>
+          <!-- Footer End -->
         </div>
-        <img src="asset/images/section/img-bg-2.png" alt="" class="map" />
-        <div class="box-gradient2"></div>
-      </footer>
-      <!-- /footer -->
+      </div>
     </div>
-    <!-- End Wrapper -->
 
-    <!-- Javascript -->
-    <script src="asset/js/bootstrap.min.js"></script>
-    <script src="asset/js/jquery.min.js"></script>
-    <script src="asset/js/jquery.validate.min.js"></script>
-    <script src="asset/js/lazysize.min.js"></script>
-    <script src="asset/js/wow.min.js"></script>
-    <script src="asset/js/swiper-bundle.min.js"></script>
-    <script src="asset/js/swiper.js"></script>
-    <script src="asset/js/gsap.min.js"></script>
-    <script src="asset/js/Splitetext.js"></script>
-    <script src="asset/js/ScrollTrigger.min.js"></script>
-    <script src="asset/js/ScrollSmooth.js"></script>
-    <script src="asset/js/handleeffectgsap.js"></script>
-    <script src="asset/js/odometer.min.js"></script>
-    <script src="asset/js/counter.js"></script>
+    <button
+      id="scrollProgress"
+      title="Scroll to top"
+      class="fixed z-1 right-20 bottom-20 size-40 rounded-full bg-black shadow-shadow-card cursor-pointer opacity-0 pointer-events-none duration-500 flex items-center justify-center"
+    >
+      <span class="icon text-xs relative z-1"
+        ><i class="fa-solid fa-chevron-up text-white"></i
+      ></span>
+      <svg class="absolute top-0 left-0 -rotate-90" width="40" height="40">
+        <circle
+          cx="20"
+          cy="20"
+          r="17"
+          stroke="#fff"
+          stroke-width="2"
+          fill="none"
+          stroke-linecap="round"
+          stroke-dasharray="100.53"
+          stroke-dashoffset="100.53"
+        ></circle>
+      </svg>
+    </button>
 
-    <script src="asset/js/infinityslide.js"></script>
-    <script src="asset/js/plugin.js"></script>
-    <script src="asset/js/lightbox.min.js"></script>
-    <script src="asset/js/main.js"></script>
-    <!-- /Javascript -->
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/gsap/gsap.min.js"></script>
+    <script src="assets/vendor/gsap/MotionPathPlugin.min.js"></script>
+    <script src="assets/vendor/gsap/ScrollTrigger.min.js"></script>
+    <script src="assets/vendor/gsap/ScrollSmoother.js"></script>
+    <script src="assets/vendor/SplitText/SplitText.min.js"></script>
+    <script src="assets/js/dz.ajax.js"></script>
+    <script src="assets/js/animation.js"></script>
+    <script src="assets/vendor/apexcharts/apexcharts.min.js"></script>
+    <!-- <script src="../../../www.google.com/recaptcha/api.js"></script> -->
+    <script src="assets/js/dz.carousel.js"></script>
+    <script src="assets/js/custom.js"></script>
   </body>
 </html>
